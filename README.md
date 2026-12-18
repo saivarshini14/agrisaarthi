@@ -1,240 +1,174 @@
+# 🌱 AgriSaarthi – AI-Powered Smart Crop Advisory Platform
 
+### An Intelligent AI-Based Farming Assistance System
 
-\# AgriSaarthi 🌱
+## 🚀 Live Demo
 
-\### An Intelligent AI-Powered Crop Advisory Platform
+**Website:** https://agrisaarthi-fawn.vercel.app/
 
+**GitHub Repository:** https://github.com/saivarshini14/agrisaarthi
 
+**Backend API Documentation:** https://agrisaarthi-backend-ajeh.onrender.com/docs
 
-AgriSaarthi is an AI-powered smart farming platform designed to help farmers make informed agricultural decisions through machine learning, weather information, soil analysis and crop disease screening.
+---
 
+## 📌 Project Overview
 
+AgriSaarthi is an AI-powered smart crop advisory platform designed to support farmers in making informed agricultural decisions.
 
-\## Features
+The platform combines Machine Learning, weather information, soil analysis, and plant disease detection to provide useful farming insights through a simple and user-friendly interface.
 
+Our goal is to make smart farming assistance more accessible through technology.
 
+## ✨ Key Features
 
-\- \*\*Crop Recommendation:\*\* Recommends suitable crops using soil and environmental parameters.
+### 1. 🌾 AI-Based Crop Recommendation
+- Recommends suitable crops based on soil nutrients and environmental conditions.
+- Uses a Gaussian Naive Bayes Machine Learning model.
+- Provides alternative crop suggestions.
+- Supports 22 crop categories.
 
-\- \*\*Soil Analysis:\*\* Provides preliminary soil condition, nutrient and moisture insights.
+### 2. 🌱 Soil Analysis
+- Analyzes soil pH.
+- Evaluates nitrogen, phosphorus, and potassium values.
+- Checks soil moisture.
+- Provides basic soil condition insights and advisory suggestions.
 
-\- \*\*Weather Advisory:\*\* Displays current weather conditions and farming guidance.
+### 3. 🌦️ Weather Advisory
+- Provides weather information.
+- Helps farmers understand environmental conditions.
+- Uses the Open-Meteo API.
 
-\- \*\*Disease Detection:\*\* Uses a trained MobileNetV2 model exported to ONNX to screen supported leaf images.
+### 4. 🍃 Plant Disease Detection
+- Uses an ONNX-based deep learning model.
+- Analyzes uploaded plant leaf images.
+- Provides prediction results and disease advisory information.
+- Currently supports six PlantVillage categories.
 
-\- \*\*Multilingual Interface:\*\* Supports English and Telugu.
+## 🛠️ Technology Stack
 
-\- \*\*Farming Dashboard:\*\* Displays recent farming analysis results.
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Axios
+- React Router
+- Lucide React
 
+**Backend**
+- Python
+- FastAPI
+- Pydantic
+- REST API
 
+**Machine Learning & AI**
+- Gaussian Naive Bayes
+- ONNX Runtime Web
+- Deep Learning
 
-\## Technology Stack
+**External API**
+- Open-Meteo Weather API
 
+**Deployment**
+- Vercel – Frontend
+- Render – Backend
+- GitHub – Version Control
 
-
-\### Frontend
-
-\- React.js
-
-\- Vite
-
-\- JavaScript
-
-\- Axios
-
-\- React Router
-
-\- Lucide React
-
-\- ONNX Runtime Web
-
-
-
-\### Backend
-
-\- Python
-
-\- FastAPI
-
-\- Pydantic
-
-
-
-\### Machine Learning
-
-\- Gaussian Naive Bayes – Crop Recommendation
-
-\- MobileNetV2 – Leaf Disease Classification
-
-\- ONNX – Browser-based model inference
-
-
-
-\## Project Structure
-
-
+## 🏗️ Project Structure
 
 ```text
-
-agrisaarthi/
-
+AgriSaarthi/
+│
 ├── backend/
-
 │   ├── main.py
-
+│   ├── requirements.txt
 │   └── ml/
-
-│       ├── crop\_model.json
-
-│       ├── Crop\_recommendation.csv
-
-│       └── train\_model.py
-
+│       ├── crop_model.json
+│       ├── Crop_recommendation.csv
+│       └── disease_dataset/
+│
 ├── frontend/
-
 │   ├── public/
-
 │   │   ├── models/
-
 │   │   └── ort/
-
-│   └── src/
-
-├── documentation/
-
+│   ├── src/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── index.html
+│
 ├── .gitignore
-
 └── README.md
-
 ```
 
+## ⚙️ Installation and Setup
 
+### Prerequisites
+- Python
+- Node.js
+- npm
+- Git
 
-\## Running the Project
-
-
-
-\### 1. Backend
-
-
+### 1. Clone the Repository
 
 ```bash
+git clone https://github.com/saivarshini14/agrisaarthi.git
+cd agrisaarthi
+```
 
+### 2. Start the Backend
+
+```bash
 cd backend
-
-python -m venv venv
-
+pip install -r requirements.txt
+uvicorn main:app --reload
 ```
 
+Backend runs at:
 
+http://127.0.0.1:8000
 
-Activate the environment on Windows:
+API documentation:
 
+http://127.0.0.1:8000/docs
 
-
-```bash
-
-venv\\Scripts\\activate
-
-```
-
-
-
-Install dependencies:
-
-
-
-```bash
-
-pip install fastapi uvicorn pydantic
-
-```
-
-
-
-Start the backend:
-
-
-
-```bash
-
-python -m uvicorn main:app --reload
-
-```
-
-
-
-Backend URL: http://127.0.0.1:8000
-
-
-
-API documentation: http://127.0.0.1:8000/docs
-
-
-
-\### 2. Frontend
-
-
+### 3. Start the Frontend
 
 Open another terminal:
 
-
-
 ```bash
-
 cd frontend
-
 npm install
-
 npm run dev
-
 ```
 
+Frontend runs at:
 
+http://localhost:5173
 
-Frontend URL: http://localhost:5173
+## 🎯 Project Objective
 
+To develop an intelligent agricultural assistance platform that combines AI and digital technologies to help farmers make better-informed decisions about crop selection, soil conditions, weather, and plant health.
 
+## 🔮 Future Enhancements
 
-\## Machine Learning Model Scope
+- Multilingual farming assistance.
+- Personalized crop advisory.
+- Expanded plant disease coverage.
+- Farming history and analytics.
+- More advanced AI-based agricultural recommendations.
 
+## 👩‍💻 Developed For
 
+**InnovateX'26 Hackathon**
 
-The crop recommendation model uses the Crop Recommendation dataset.
+**Project Name:** AgriSaarthi
 
+**Domain:** Artificial Intelligence, Machine Learning and Smart Agriculture
 
+---
 
-The disease detection model currently supports six PlantVillage classes. Its output is an AI screening result and should not be treated as a confirmed field diagnosis.
-
-
-
-\## Future Improvements
-
-
-
-\- MySQL database integration
-
-\- Farming activity history
-
-\- Additional crop disease classes
-
-\- Deployment and cloud hosting
-
-
-
-\## Disclaimer
-
-
-
-AgriSaarthi provides decision-support information. Farmers should validate recommendations with local agricultural experts and soil testing services.
-
-
-
-\## Project
-
-
-
-Developed for InnovateX'26.
-
-
-
+*AgriSaarthi – Grow Smarter, Farm Better. 🌱*
