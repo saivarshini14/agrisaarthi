@@ -78,7 +78,7 @@ function CropRecommendation() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/recommend-crop",
+        "https://agrisaarthi-backend-ajeh.onrender.com/recommend-crop",
         {
           N: Number(formData.N),
           P: Number(formData.P),

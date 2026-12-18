@@ -96,7 +96,7 @@ function SoilAnalysis() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/analyze-soil",
+        "https://agrisaarthi-backend-ajeh.onrender.com/analyze-soil",
         {
           ph: Number(form.ph),
           nitrogen: Number(form.nitrogen),
